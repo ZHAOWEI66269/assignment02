@@ -18,12 +18,12 @@ U.S. nonfarm employment fell from its pre-shock peak to a trough in April 2020 a
 
 ## Interpretation limits
 
-Payroll employment counts jobs rather than individual workers. The series are seasonally adjusted and subject to revision. The analysis describes recovery patterns and does not identify causal effects of specific policies.
+Payroll employment counts jobs rather than individual workers. The source series can differ in seasonal adjustment and are subject to revision. The analysis describes recovery patterns and does not identify causal effects of specific policies.
 
 ## Key visual files
 
-- `05_Figures/final/final_visual.png`
-- `05_Figures/final/state_recovery_map.png`
-- `06_Output/final/state_recovery_map.html`
-- `06_Output/final/project_summary.md`
-- `06_Output/final/visual_justification.md`
+- [Final visualization](final_visual.png)
+- [Design notes](visual_justification.md)
+- [Data quality report](data_quality_report.json)
+
+The notebook generates the interactive map.
